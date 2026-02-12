@@ -1,0 +1,106 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: white;
+
+    /* Fondo oscuro con estrellas */
+    background: radial-gradient(white 1px, transparent 1px),
+                radial-gradient(white 1px, transparent 1px),
+                linear-gradient(#0b0033, #000);
+    background-size: 50px 50px, 100px 100px, cover;
+    background-position: 0 0, 25px 25px, center;
+}
+
+/* Contenedor */
+.contenedor {
+    width: 85%;
+    margin: 30px auto;
+    background-color: rgba(20, 0, 50, 0.85);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* Título */
+.titulo {
+    font-family: 'Cinzel', serif;
+    background: linear-gradient(90deg, #3a0ca3, #7fd0ff, #3a0ca3);
+    padding: 18px;
+    text-align: center;
+    font-size: 34px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    color: white;
+
+    /* brillo */
+    text-shadow: 0 0 10px #7fd0ff,
+                 0 0 20px #7fd0ff,
+                 0 0 30px #3a0ca3;
+}
+
+
+/* Contenido */
+.contenido {
+    display: flex;
+    gap: 20px;
+}
+
+/* Poster */
+.poster img {
+    width: 220px;
+    border-radius: 10px;
+    border: 3px solid #7fd0ff;
+}
+
+/* Info derecha */
+.info {
+    flex: 1;
+}
+
+/* Sinopsis */
+.sinopsis {
+    background-color: #2d1b69;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.genero {
+    background-color: #7fd0ff;
+    color: black;
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* Opinión */
+.opinion {
+    background-color: #0aa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Botón estilo botones de la película */
+.boton {
+    background-color: black;
+    color: #7fd0ff;
+    border: 2px solid #7fd0ff;
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: #7fd0ff;
+    color: black;
+}
+
+/* Footer */
+.footer {
+    background-color: #111133;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
